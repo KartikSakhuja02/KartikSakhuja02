@@ -45,4 +45,3 @@ I’m **Kartik Sakhuja**, a computer science student at MIT-ADT University, Pune
 My projects include [AlignNova](https://github.com/KartikSakhuja02/AlignNova), [YoJa](https://github.com/KartikSakhuja02/YojaKartik), [license plate detection](https://github.com/KartikSakhuja02/LicensePlateDetection-AIML), and [sign language detection](https://github.com/KartikSakhuja02/Sign-Language-Detection). I’m comfortable with Python, FastAPI, React, PostgreSQL, Snowflake, OpenCV, TensorFlow, Docker, and AWS.
 
 </details>
-
