@@ -5,7 +5,7 @@
 
   <a href="https://www.linkedin.com/in/kartik-sakhuja-33a67b286/">LinkedIn</a> ·
   <a href="https://github.com/KartikSakhuja02?tab=repositories">Projects</a> ·
-  <a href="https://align-nova.vercel.app/">AlignNova live</a>
+  <a href="https://alignnovaw.onrender.com/">AlignNova live</a>
 </div>
 
 ### Hello, I'm Kartik 👋
@@ -26,7 +26,7 @@ I'm a computer science student at **MIT-ADT University, Pune** who enjoys turnin
 | --- | --- |
 | 🍇 Vineyard AI | At NRCG, trained a grape-counting model and built an edge-to-cloud inference pipeline for yield estimation. |
 | [🧘 YoJa](https://github.com/KartikSakhuja02/YojaKartik) | AI yoga posture correction with FastAPI, MediaPipe, OpenCV, and a pose evaluation workflow. |
-| [🎓 AlignNova](https://github.com/KartikSakhuja02/AlignNova) · [Live app](https://align-nova.vercel.app/) | Placement portal with student and admin workflows, React, FastAPI, PostgreSQL, Snowflake analytics, and document RAG. |
+| [🎓 AlignNova](https://github.com/KartikSakhuja02/AlignNova) · [Live app](https://alignnovaw.onrender.com/) | Placement portal with student and admin workflows, React, FastAPI, PostgreSQL, Snowflake analytics, and document RAG. |
 | [🚘 License plate detection](https://github.com/KartikSakhuja02/LicensePlateDetection-AIML) | Computer vision pipeline using YOLO, tracking, and OCR. |
 
 ### The journey so far
