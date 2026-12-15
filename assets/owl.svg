@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-labelledby="title desc">
+  <title id="title">Night owl</title>
+  <desc id="desc">A teal and golden owl perched under a crescent moon</desc>
+  <defs>
+    <linearGradient id="body" x2="0" y2="1"><stop stop-color="#244667"/><stop offset="1" stop-color="#13283e"/></linearGradient>
+    <linearGradient id="wing" x2="0" y2="1"><stop stop-color="#43d5b7"/><stop offset="1" stop-color="#219e9a"/></linearGradient>
+  </defs>
+  <circle cx="120" cy="120" r="112" fill="#0d1b2e"/>
+  <circle cx="177" cy="53" r="23" fill="#f5b957"/>
+  <circle cx="187" cy="43" r="23" fill="#0d1b2e"/>
+  <circle cx="42" cy="57" r="2.5" fill="#f5b957"/>
+  <circle cx="68" cy="34" r="2" fill="#43d5b7"/>
+  <circle cx="207" cy="103" r="2" fill="#43d5b7"/>
+  <path d="M36 201h168" stroke="#4b7188" stroke-width="6" stroke-linecap="round"/>
+  <path d="M61 201c16-11 35-11 50 0m16 0c16-11 35-11 50 0" fill="none" stroke="#45d4b4" stroke-width="4" stroke-linecap="round"/>
+  <path d="M57 101 60 60l32 20c18-8 38-8 56 0l32-20 3 41c10 15 15 32 15 51 0 43-35 68-78 68s-78-25-78-68c0-19 5-36 15-51Z" fill="url(#body)" stroke="#67d8c2" stroke-width="4"/>
+  <path d="M54 131c-15 16-11 43 12 56 6-18 16-30 29-35m91-21c15 16 11 43-12 56-6-18-16-30-29-35" fill="url(#wing)" stroke="#67d8c2" stroke-width="3"/>
+  <path d="M82 82c15 0 29 8 38 18 9-10 23-18 38-18 17 0 30 13 30 31s-14 33-31 33c-16 0-28-9-37-21-9 12-21 21-37 21-17 0-31-15-31-33s13-31 30-31Z" fill="#e7f4ed"/>
+  <circle cx="85" cy="111" r="16" fill="#f5b957"/><circle cx="155" cy="111" r="16" fill="#f5b957"/>
+  <circle cx="87" cy="111" r="8" fill="#152a42"/><circle cx="153" cy="111" r="8" fill="#152a42"/>
+  <circle cx="90" cy="107" r="2.5" fill="#fff"/><circle cx="156" cy="107" r="2.5" fill="#fff"/>
+  <path d="m120 124-10 14 10 9 10-9Z" fill="#ee9f58"/>
+  <path d="M109 175c7 5 15 5 22 0" fill="none" stroke="#67d8c2" stroke-width="4" stroke-linecap="round"/>
+  <path d="M106 198v12m28-12v12" stroke="#f5b957" stroke-width="5" stroke-linecap="round"/>
+</svg>
