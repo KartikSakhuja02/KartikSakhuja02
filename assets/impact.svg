@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="355" viewBox="0 0 1200 355" role="img" aria-label="Impact: 10,000 grape images, 92 percent detection accuracy, 30 frames per second on Jetson Orin, first place among more than 100 INNOVATEX teams.">
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#101a28"/><stop offset="1" stop-color="#1a3444"/></linearGradient></defs>
+<rect width="1200" height="355" rx="28" fill="url(#bg)"/>
+<rect x="1" y="1" width="1198" height="353" rx="27" fill="none" stroke="#35516a" stroke-opacity=".7"/>
+<circle cx="59" cy="58" r="6" fill="#76dfc4"/>
+<text x="78" y="69" fill="#f3f7f5" font-family="Georgia, serif" font-size="38" font-weight="700">Impact</text>
+<text x="59" y="104" fill="#b5c9d1" font-family="Arial, sans-serif" font-size="22" font-weight="400">A few results from research, engineering, and competition</text>
+<rect x="47" y="138" width="258" height="174" rx="18" fill="#1e3045" stroke="#35516a"/>
+<rect x="66" y="158" width="34" height="5" rx="2" fill="#76dfc4"/>
+<text x="67" y="222" fill="#f4bc6a" font-family="Georgia, serif" font-size="51" font-weight="700">10,000</text>
+<text x="67" y="265" fill="#f3f7f5" font-family="Arial, sans-serif" font-size="23" font-weight="700">grape images</text>
+<text x="67" y="292" fill="#b5c9d1" font-family="Arial, sans-serif" font-size="19" font-weight="400">trained and evaluated</text>
+<rect x="330" y="138" width="258" height="174" rx="18" fill="#1e3045" stroke="#35516a"/>
+<rect x="349" y="158" width="34" height="5" rx="2" fill="#76dfc4"/>
+<text x="350" y="222" fill="#f4bc6a" font-family="Georgia, serif" font-size="51" font-weight="700">92%</text>
+<text x="350" y="265" fill="#f3f7f5" font-family="Arial, sans-serif" font-size="23" font-weight="700">detection accuracy</text>
+<text x="350" y="292" fill="#b5c9d1" font-family="Arial, sans-serif" font-size="19" font-weight="400">in vineyard research</text>
+<rect x="613" y="138" width="258" height="174" rx="18" fill="#1e3045" stroke="#35516a"/>
+<rect x="632" y="158" width="34" height="5" rx="2" fill="#76dfc4"/>
+<text x="633" y="222" fill="#f4bc6a" font-family="Georgia, serif" font-size="51" font-weight="700">30 FPS</text>
+<text x="633" y="265" fill="#f3f7f5" font-family="Arial, sans-serif" font-size="23" font-weight="700">edge inference</text>
+<text x="633" y="292" fill="#b5c9d1" font-family="Arial, sans-serif" font-size="19" font-weight="400">on Jetson Orin</text>
+<rect x="896" y="138" width="258" height="174" rx="18" fill="#1e3045" stroke="#35516a"/>
+<rect x="915" y="158" width="34" height="5" rx="2" fill="#76dfc4"/>
+<text x="916" y="222" fill="#f4bc6a" font-family="Georgia, serif" font-size="51" font-weight="700">1st</text>
+<text x="916" y="265" fill="#f3f7f5" font-family="Arial, sans-serif" font-size="23" font-weight="700">INNOVATEX 2026</text>
+<text x="916" y="292" fill="#b5c9d1" font-family="Arial, sans-serif" font-size="19" font-weight="400">among 100+ teams</text>
+</svg>
